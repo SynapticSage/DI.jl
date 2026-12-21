@@ -7,25 +7,16 @@
 
 # DI.jl: a data interface for neural event analysis
 
-DI.jl loads, aligns and filters neural and behavioral events as plain
-[DataFrames](https://dataframes.juliadata.org). Every data source is a tidy table,
-with one observation per row and one property per column: spikes, oscillation
-cycles, ripples, trials, camera frames, continuous LFP. Tables share key columns,
-so any analysis can pull what it needs from the others with ordinary joins and a
-nearest-time lookup.
+DI.jl loads, aligns and filters neural and behavioral events as tidy
+[DataFrames](https://dataframes.juliadata.org): spikes, oscillation cycles,
+ripples, trials, camera frames, LFP. Tables share key columns, so any one can
+borrow columns from another by key or by nearest time.
 
-Its core pieces don't depend on any one experiment. They are a table per source,
-shared keys, nearest-time `register`, interval-to-sample marking, composable
-filters and stacking sessions into one dataset. They work for any event that has
-a timestamp, or a start and a stop, on any timescale: spikes over milliseconds,
-oscillation cycles and ripples over tens of milliseconds, trials over seconds,
-sessions over days. Adding a new kind of event takes a path function, a loader
-and an entry in the registries (see [Loading](#loading-ask-by-name-get-aligned-tables)).
+The core isn't tied to one experiment. It handles any event with a timestamp or
+a start and stop, from spikes over milliseconds to sessions over days. The
+examples come from hippocampal–prefrontal recordings in rats on a memory maze.
 
-The examples come from the project it grew out of: hippocampal–prefrontal
-recordings in rats during a memory-guided maze task. The task-specific parts are
-the derived behavior columns and the predefined conditions in `Filt`; a new
-experiment would swap those for its own. See [Status and install](#status-and-install).
+![One tidy table per data source, joined by shared keys](docs/figures/01-data-model.png)
 
 > **Vocabulary**
 > - **unit**: one sorted neuron (spikes assigned to a single cell).
@@ -38,8 +29,6 @@ experiment would swap those for its own. See [Status and install](#status-and-in
 > - **superanimal**: several animal-days stacked into one dataset (see figure 5).
 
 ## The data model
-
-![One tidy table per data source, joined by shared keys](docs/figures/01-data-model.png)
 
 Each source lives in its own table with a fixed row grain: one camera frame,
 one spike, one LFP sample, one event, one unit. Tables connect through shared
@@ -183,6 +172,8 @@ original lab setup:
 - Several paths are hard-coded: video folders, the DeepLabCut folder, the
   decoder output folder, and the animal list in `DI.animal_set`.
 - `Project.toml` lists many more dependencies than the package uses.
+- The task-specific parts are the derived behavior columns and the predefined
+  conditions in `Filt`; a new experiment would swap in its own.
 
 ```julia
 using Pkg
