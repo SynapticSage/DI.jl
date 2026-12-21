@@ -5,18 +5,27 @@
   </picture>
 </p>
 
-# DI.jl: a data interface for electrophysiology and behavior
+# DI.jl: a data interface for neural event analysis
 
-DI.jl loads, aligns and filters the data from rat electrophysiology experiments
-(spikes, LFP, ripples, camera-tracked behavior) as plain
+DI.jl loads, aligns and filters neural and behavioral events as plain
 [DataFrames](https://dataframes.juliadata.org). Every data source is a tidy table,
-with one observation per row and one property per column. Tables share key
-columns, so any analysis can pull what it needs from the others with ordinary
-joins and a nearest-time lookup.
+with one observation per row and one property per column: spikes, oscillation
+cycles, ripples, trials, camera frames, continuous LFP. Tables share key columns,
+so any analysis can pull what it needs from the others with ordinary joins and a
+nearest-time lookup.
 
-It was built for hippocampal–prefrontal recordings during a memory-guided maze
-task, and it is research code from that project rather than a general-purpose
-package. See [Status and install](#status-and-install).
+Its core pieces don't depend on any one experiment. They are a table per source,
+shared keys, nearest-time `register`, interval-to-sample marking, composable
+filters and stacking sessions into one dataset. They work for any event that has
+a timestamp, or a start and a stop, on any timescale: spikes over milliseconds,
+oscillation cycles and ripples over tens of milliseconds, trials over seconds,
+sessions over days. Adding a new kind of event takes a path function, a loader
+and an entry in the registries (see [Loading](#loading-ask-by-name-get-aligned-tables)).
+
+The examples come from the project it grew out of: hippocampal–prefrontal
+recordings in rats during a memory-guided maze task. The task-specific parts are
+the derived behavior columns and the predefined conditions in `Filt`; a new
+experiment would swap those for its own. See [Status and install](#status-and-install).
 
 > **Vocabulary**
 > - **unit**: one sorted neuron (spikes assigned to a single cell).
@@ -162,7 +171,7 @@ converted to Arrow. CSV still loads with `type = "csv"`.
 
 ## Status and install
 
-This is working research code (last active in 2023), not a registered package.
+DI.jl is not a registered package, and the code was last active in 2023.
 It has not been tested on a fresh machine, and a few things tie it to the
 original lab setup:
 
