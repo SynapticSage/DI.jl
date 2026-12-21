@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/logo-dark.svg">
+    <img alt="DI.jl logo: three linked tables in Julia's red, green and purple" src="docs/logo/logo-light.svg" width="560">
+  </picture>
+</p>
+
 # DI.jl: a data interface for electrophysiology and behavior
 
 DI.jl loads, aligns and filters the data from rat electrophysiology experiments
