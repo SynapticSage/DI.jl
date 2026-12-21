@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860"><defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a96"/></marker><marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#55555f"/></marker><marker id="arrow-behavior" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00a888"/></marker><marker id="arrow-spikes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#425BB5"/></marker><marker id="arrow-cells" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker><marker id="arrow-lfp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d28e05"/></marker><marker id="arrow-events" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ec4647"/></marker><marker id="arrow-task" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker></defs><rect width="1200" height="860" fill="#ffffff"/><text x="40" y="48" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">Filt.get_filters(): 48 named conditions from a few small parts</text>
+<text x="40" y="76" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">A filter is an OrderedDict of column =&gt; predicate. get_filters() merges a base filter with each task condition, then with each place.</text>
+<text x="40" y="116" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">base, applied to every filter</text>
+<rect x="40" y="126" width="430" height="44" rx="8" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<text x="54" y="145" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">"velVec" =&gt; |v| &gt; 2</text>
+<text x="54" y="162" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">speed_lib: moving, liberal threshold</text>
+<rect x="40" y="176" width="430" height="44" rx="8" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<text x="54" y="195" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">[:time, :unit] =&gt; per unit</text>
+<text x="54" y="212" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">spikecount: unit fired more than 50 spikes</text>
+<text x="40" y="248" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">task condition</text>
+<rect x="40" y="258" width="430" height="44" rx="8" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<text x="54" y="277" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">"correct" =&gt; ==(1) | ==(0)</text>
+<text x="54" y="294" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">correct | error</text>
+<rect x="40" y="308" width="430" height="44" rx="8" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<text x="54" y="327" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">"cuemem"  =&gt; ==(0) | ==(1)</text>
+<text x="54" y="344" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">cue | memory</text>
+<rect x="40" y="358" width="430" height="44" rx="8" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<text x="54" y="377" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">"time"    =&gt; row order</text>
+<text x="54" y="394" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">firsthalf | lasthalf | evens | odds</text>
+<text x="40" y="430" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">place</text>
+<rect x="40" y="440" width="430" height="44" rx="8" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<text x="54" y="459" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">"ha" =&gt; ==('H') | ==('A')</text>
+<text x="54" y="476" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">home | arena</text>
+<text x="40" y="512" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">group-level filters</text>
+<text x="40" y="532" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">spikecount and trajectory diversity are judged per unit,</text>
+<text x="40" y="550" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">then mapped back to rows; precache() stores the verdict</text>
+<text x="40" y="568" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">as a column so it is computed once.</text>
+<text x="510" y="116" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">condition</text>
+<text x="723.0" y="116" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="#55555f" text-anchor="middle" xml:space="preserve">anywhere</text>
+<text x="909.0" y="116" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="#55555f" text-anchor="middle" xml:space="preserve">home_…</text>
+<text x="1095.0" y="116" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="#55555f" text-anchor="middle" xml:space="preserve">arena_…</text>
+<text x="510" y="147" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">all</text>
+<rect x="634" y="131" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="147.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:all</text>
+<rect x="820" y="131" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="147.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_all</text>
+<rect x="1006" y="131" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="147.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_all</text>
+<text x="510" y="177" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">task</text>
+<rect x="634" y="161" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="177.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:task</text>
+<rect x="820" y="161" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="177.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_task</text>
+<rect x="1006" y="161" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="177.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_task</text>
+<text x="510" y="207" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">nontask</text>
+<rect x="634" y="191" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="207.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:nontask</text>
+<rect x="820" y="191" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="207.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_nontask</text>
+<rect x="1006" y="191" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="207.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_nontask</text>
+<text x="510" y="237" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">correct</text>
+<rect x="634" y="221" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="237.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:correct</text>
+<rect x="820" y="221" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="237.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_correct</text>
+<rect x="1006" y="221" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="237.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_correct</text>
+<text x="510" y="267" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">error</text>
+<rect x="634" y="251" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="267.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:error</text>
+<rect x="820" y="251" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="267.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_error</text>
+<rect x="1006" y="251" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="267.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_error</text>
+<text x="510" y="297" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">cue</text>
+<rect x="634" y="281" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="297.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:cue</text>
+<rect x="820" y="281" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="297.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_cue</text>
+<rect x="1006" y="281" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="297.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_cue</text>
+<text x="510" y="327" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">memory</text>
+<rect x="634" y="311" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="327.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:memory</text>
+<rect x="820" y="311" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="327.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_memory</text>
+<rect x="1006" y="311" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="327.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_memory</text>
+<text x="510" y="357" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">cue_correct</text>
+<rect x="634" y="341" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="357.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:cue_correct</text>
+<rect x="820" y="341" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="357.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_cue_correct</text>
+<rect x="1006" y="341" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="357.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_cue_correct</text>
+<text x="510" y="387" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">cue_error</text>
+<rect x="634" y="371" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="387.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:cue_error</text>
+<rect x="820" y="371" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="387.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_cue_error</text>
+<rect x="1006" y="371" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="387.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_cue_error</text>
+<text x="510" y="417" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">mem_correct</text>
+<rect x="634" y="401" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="417.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:mem_correct</text>
+<rect x="820" y="401" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="417.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_mem_correct</text>
+<rect x="1006" y="401" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="417.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_mem_correct</text>
+<text x="510" y="447" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">mem_error</text>
+<rect x="634" y="431" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="447.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:mem_error</text>
+<rect x="820" y="431" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="447.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_mem_error</text>
+<rect x="1006" y="431" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="447.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_mem_error</text>
+<text x="510" y="477" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">firsthalf</text>
+<rect x="634" y="461" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="477.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:firsthalf</text>
+<rect x="820" y="461" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="477.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_firsthalf</text>
+<rect x="1006" y="461" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="477.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_firsthalf</text>
+<text x="510" y="507" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">lasthalf</text>
+<rect x="634" y="491" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="507.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:lasthalf</text>
+<rect x="820" y="491" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="507.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_lasthalf</text>
+<rect x="1006" y="491" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="507.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_lasthalf</text>
+<text x="510" y="537" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">evens</text>
+<rect x="634" y="521" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="537.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:evens</text>
+<rect x="820" y="521" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="537.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_evens</text>
+<rect x="1006" y="521" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="537.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_evens</text>
+<text x="510" y="567" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">odds</text>
+<rect x="634" y="551" width="178" height="24" rx="6" fill="#eceff8" stroke="none" stroke-width="1" />
+<text x="644" y="567.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:odds</text>
+<rect x="820" y="551" width="178" height="24" rx="6" fill="#dde1f2" stroke="none" stroke-width="1" />
+<text x="830" y="567.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home_odds</text>
+<rect x="1006" y="551" width="178" height="24" rx="6" fill="#cad1ea" stroke="none" stroke-width="1" />
+<text x="1016" y="567.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena_odds</text>
+<text x="510" y="597" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">home</text>
+<rect x="634" y="581" width="178" height="24" rx="6" fill="#d6ecda" stroke="none" stroke-width="1" />
+<text x="644" y="597.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:home</text>
+<rect x="820" y="581" width="178" height="24" rx="6" fill="none" stroke="#d9d9df" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="1006" y="581" width="178" height="24" rx="6" fill="none" stroke="#d9d9df" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="510" y="627" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">arena</text>
+<rect x="634" y="611" width="178" height="24" rx="6" fill="#d6ecda" stroke="none" stroke-width="1" />
+<text x="644" y="627.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">:arena</text>
+<rect x="820" y="611" width="178" height="24" rx="6" fill="none" stroke="#d9d9df" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="1006" y="611" width="178" height="24" rx="6" fill="none" stroke="#d9d9df" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="510" y="660" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">+ :none (no filtering).  Dashed cells (home_home, …) are dropped as redundant.</text>
+<rect x="510" y="676" width="650" height="136" rx="8" fill="#f5f5f7" stroke="#d9d9df" stroke-width="1" />
+<text x="526" y="702" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">F = DI.Filt.get_filters()</text>
+<text x="526" y="721" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">beh, spikes = DIutils.filtreg.filterAndRegister(beh, spikes;</text>
+<text x="526" y="740" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">    filters = F[:arena_mem_correct],</text>
+<text x="526" y="759" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">    filter_skipmissingcols = true)</text>
+<text x="526" y="778" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#8a8a96" text-anchor="start" xml:space="preserve"># columns the filter needs (velVec, correct, cuemem, ha)</text>
+<text x="526" y="797" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#8a8a96" text-anchor="start" xml:space="preserve"># are registered from behavior onto spikes first</text>
+<text x="510" y="846" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">Filt.get_comparisons() pairs them for contrasts: cue vs memory, error vs correct, home vs arena, …</text></svg>

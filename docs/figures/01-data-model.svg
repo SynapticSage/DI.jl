@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a96"/></marker><marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#55555f"/></marker><marker id="arrow-behavior" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00a888"/></marker><marker id="arrow-spikes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#425BB5"/></marker><marker id="arrow-cells" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker><marker id="arrow-lfp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d28e05"/></marker><marker id="arrow-events" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ec4647"/></marker><marker id="arrow-task" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker></defs><rect width="1200" height="800" fill="#ffffff"/><text x="40" y="48" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">DI.jl data model: one tidy table per data source</text>
+<text x="40" y="76" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">Each row is one observation and each column one property. Tables share key columns, so any table can borrow columns from another.</text>
+<rect x="40" y="130" width="270" height="312" rx="10" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<path d="M40,140 a10,10 0 0 1 10,-10 h250 a10,10 0 0 1 10,10 v44 h-270 z" fill="#def4f0"/>
+<rect x="40" y="142" width="5" height="30" rx="2" fill="#00a888" stroke="none" stroke-width="1" />
+<text x="56" y="155" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">behavior</text>
+<text x="56" y="174" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">one row = one camera frame</text>
+<rect x="246" y="142" width="54" height="20" rx="10" fill="#ffffff" stroke="#66cbb8" stroke-width="1" />
+<text x="273.0" y="156" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" font-style="normal" fill="#55555f" text-anchor="middle" xml:space="preserve">arrow</text>
+<circle cx="60" cy="205.0" r="4" fill="#00a888" stroke="none" stroke-width="1"/>
+<text x="72" y="209.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">time</text>
+<circle cx="60" cy="227.0" r="4" fill="#00a888" stroke="none" stroke-width="1"/>
+<text x="72" y="231.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">epoch</text>
+<text x="72" y="253.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">x, y</text>
+<text x="72" y="275.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">velVec  (complex)</text>
+<text x="72" y="297.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">speed</text>
+<text x="72" y="319.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">traj, block</text>
+<text x="72" y="341.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">correct, cuemem</text>
+<text x="72" y="363.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">startWell, stopWell</text>
+<text x="72" y="385.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">added on load: homewell,</text>
+<text x="72" y="407.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">hatraj, ha, poke, moving,</text>
+<text x="72" y="429.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">immobility</text>
+<rect x="340" y="130" width="240" height="224" rx="10" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<path d="M340,140 a10,10 0 0 1 10,-10 h220 a10,10 0 0 1 10,10 v44 h-240 z" fill="#e6eaf5"/>
+<rect x="340" y="142" width="5" height="30" rx="2" fill="#425BB5" stroke="none" stroke-width="1" />
+<text x="356" y="155" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">spikes</text>
+<text x="356" y="174" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">one row = one spike</text>
+<rect x="516" y="142" width="54" height="20" rx="10" fill="#ffffff" stroke="#8e9dd3" stroke-width="1" />
+<text x="543.0" y="156" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" font-style="normal" fill="#55555f" text-anchor="middle" xml:space="preserve">arrow</text>
+<circle cx="360" cy="205.0" r="4" fill="#425BB5" stroke="none" stroke-width="1"/>
+<text x="372" y="209.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">time</text>
+<circle cx="360" cy="227.0" r="4" fill="#425BB5" stroke="none" stroke-width="1"/>
+<text x="372" y="231.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">unit</text>
+<text x="372" y="253.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">area</text>
+<circle cx="360" cy="271.0" r="4" fill="#425BB5" stroke="none" stroke-width="1"/>
+<text x="372" y="275.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">epoch</text>
+<text x="372" y="297.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">areaunit</text>
+<text x="372" y="319.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">any behavior column,</text>
+<text x="372" y="341.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">via register()</text>
+<rect x="610" y="130" width="250" height="180" rx="10" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<path d="M610,140 a10,10 0 0 1 10,-10 h230 a10,10 0 0 1 10,10 v44 h-250 z" fill="#f9f0de"/>
+<rect x="610" y="142" width="5" height="30" rx="2" fill="#d28e05" stroke="none" stroke-width="1" />
+<text x="626" y="155" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">lfp</text>
+<text x="626" y="174" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">one row = one sample, one tetrode</text>
+<rect x="820" y="142" width="30" height="20" rx="10" fill="#ffffff" stroke="#e4bb69" stroke-width="1" />
+<text x="835.0" y="156" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" font-style="normal" fill="#55555f" text-anchor="middle" xml:space="preserve">nc</text>
+<circle cx="630" cy="205.0" r="4" fill="#d28e05" stroke="none" stroke-width="1"/>
+<text x="642" y="209.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">time</text>
+<circle cx="630" cy="227.0" r="4" fill="#d28e05" stroke="none" stroke-width="1"/>
+<text x="642" y="231.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">tetrode</text>
+<text x="642" y="253.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">broadraw</text>
+<text x="642" y="275.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">other NetCDF variables</text>
+<text x="642" y="297.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">one file per tetrode</text>
+<rect x="890" y="130" width="270" height="158" rx="10" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<path d="M890,140 a10,10 0 0 1 10,-10 h250 a10,10 0 0 1 10,10 v44 h-270 z" fill="#fde7e7"/>
+<rect x="890" y="142" width="5" height="30" rx="2" fill="#ec4647" stroke="none" stroke-width="1" />
+<text x="906" y="155" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">ripples · cycles</text>
+<text x="906" y="174" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">one row = one event</text>
+<rect x="1096" y="142" width="54" height="20" rx="10" fill="#ffffff" stroke="#f49091" stroke-width="1" />
+<text x="1123.0" y="156" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" font-style="normal" fill="#55555f" text-anchor="middle" xml:space="preserve">arrow</text>
+<circle cx="910" cy="205.0" r="4" fill="#ec4647" stroke="none" stroke-width="1"/>
+<text x="922" y="209.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">time</text>
+<circle cx="910" cy="227.0" r="4" fill="#ec4647" stroke="none" stroke-width="1"/>
+<text x="922" y="231.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">start, stop</text>
+<text x="922" y="253.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">event properties</text>
+<text x="922" y="275.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">cycles: one file per tetrode</text>
+<line x1="310" y1="205.0" x2="340" y2="205.0" stroke="#55555f" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="580" y1="205.0" x2="610" y2="205.0" stroke="#55555f" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="860" y1="205.0" x2="890" y2="205.0" stroke="#55555f" stroke-width="2.5" stroke-linecap="round"/>
+<text x="600" y="116" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" font-style="italic" fill="#55555f" text-anchor="middle" xml:space="preserve">shared clock: every time column is centred on the first behavior frame</text>
+<rect x="40" y="522" width="270" height="114" rx="10" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<path d="M40,532 a10,10 0 0 1 10,-10 h250 a10,10 0 0 1 10,10 v44 h-270 z" fill="#def0e1"/>
+<rect x="40" y="534" width="5" height="30" rx="2" fill="#008a17" stroke="none" stroke-width="1" />
+<text x="56" y="547" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">task</text>
+<text x="56" y="566" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">maze geometry, per epoch</text>
+<rect x="246" y="534" width="54" height="20" rx="10" fill="#ffffff" stroke="#66b974" stroke-width="1" />
+<text x="273.0" y="548" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" font-style="normal" fill="#55555f" text-anchor="middle" xml:space="preserve">arrow</text>
+<circle cx="60" cy="597.0" r="4" fill="#008a17" stroke="none" stroke-width="1"/>
+<text x="72" y="601.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">epoch</text>
+<text x="72" y="623.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">x, y  (px → cm)</text>
+<rect x="340" y="522" width="240" height="202" rx="10" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<path d="M340,532 a10,10 0 0 1 10,-10 h220 a10,10 0 0 1 10,10 v44 h-240 z" fill="#ece8fb"/>
+<rect x="340" y="534" width="5" height="30" rx="2" fill="#6a4ce2" stroke="none" stroke-width="1" />
+<text x="356" y="547" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">cells</text>
+<text x="356" y="566" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">one row = one sorted unit</text>
+<rect x="516" y="534" width="54" height="20" rx="10" fill="#ffffff" stroke="#a694ee" stroke-width="1" />
+<text x="543.0" y="548" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" font-style="normal" fill="#55555f" text-anchor="middle" xml:space="preserve">arrow</text>
+<circle cx="360" cy="597.0" r="4" fill="#6a4ce2" stroke="none" stroke-width="1"/>
+<text x="372" y="601.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">unit</text>
+<circle cx="360" cy="619.0" r="4" fill="#6a4ce2" stroke="none" stroke-width="1"/>
+<text x="372" y="623.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">tetrode</text>
+<text x="372" y="645.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">area</text>
+<text x="372" y="667.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">meanrate, numspikes</text>
+<text x="372" y="689.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">celltype  (:pyr | :int)</text>
+<text x="372" y="711.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">tagged tables join on unit</text>
+<rect x="610" y="522" width="250" height="158" rx="10" fill="#ffffff" stroke="#d9d9df" stroke-width="1" />
+<path d="M610,532 a10,10 0 0 1 10,-10 h230 a10,10 0 0 1 10,10 v44 h-250 z" fill="#ece8fb"/>
+<rect x="610" y="534" width="5" height="30" rx="2" fill="#6a4ce2" stroke="none" stroke-width="1" />
+<text x="626" y="547" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">tetrode</text>
+<text x="626" y="566" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">one row = one tetrode</text>
+<rect x="780" y="534" width="70" height="20" rx="10" fill="#ffffff" stroke="#a694ee" stroke-width="1" />
+<text x="815.0" y="548" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" font-style="normal" fill="#55555f" text-anchor="middle" xml:space="preserve">derived</text>
+<circle cx="630" cy="597.0" r="4" fill="#6a4ce2" stroke="none" stroke-width="1"/>
+<text x="642" y="601.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">tetrode</text>
+<text x="642" y="623.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">area</text>
+<text x="642" y="645.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.0" font-weight="400" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">n_cells, numspikes</text>
+<text x="642" y="667.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">summarised from cells</text>
+<line x1="175.0" y1="448" x2="175.0" y2="516" stroke="#008a17" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect x="144.0" y="470.0" width="62.0" height="24" rx="12" fill="#ffffff" stroke="#008a17" stroke-width="1" />
+<text x="175.0" y="486.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">epoch</text>
+<line x1="460.0" y1="360" x2="460.0" y2="516" stroke="#425BB5" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect x="433.2" y="426.0" width="53.6" height="24" rx="12" fill="#ffffff" stroke="#425BB5" stroke-width="1" />
+<text x="460.0" y="442.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">unit</text>
+<line x1="735.0" y1="316" x2="735.0" y2="516" stroke="#d28e05" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect x="695.6" y="404.0" width="78.80000000000001" height="24" rx="12" fill="#ffffff" stroke="#d28e05" stroke-width="1" />
+<text x="735.0" y="420.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="middle" xml:space="preserve">tetrode</text>
+<path d="M580,619.0 H595 V597.0 H610" stroke="#6a4ce2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<rect x="890" y="522" width="270" height="168" rx="10" fill="#f5f5f7" stroke="#d9d9df" stroke-width="1" />
+<text x="906" y="550" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">How to read this</text>
+<circle cx="912" cy="574" r="4" fill="#55555f" stroke="none" stroke-width="1"/>
+<text x="924" y="578.5" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="700" font-style="normal" fill="#1d1d1f" text-anchor="start" xml:space="preserve">key</text>
+<text x="962" y="578" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">column shared between tables</text>
+<line x1="906" y1="600" x2="946" y2="600" stroke="#55555f" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="956" y="604" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">join on that key</text>
+<line x1="906" y1="626" x2="946" y2="626" stroke="#55555f" stroke-width="2.5" stroke-linecap="round"/>
+<text x="956" y="630" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">align on time (nearest sample)</text>
+<text x="906" y="656" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="italic" fill="#55555f" text-anchor="start" xml:space="preserve">italic = derived or optional</text>
+<text x="906" y="676" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">badge = file format on disk</text>
+<text x="40" y="766" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">On disk:</text>
+<text x="110" y="766" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="400" font-style="normal" fill="#55555f" text-anchor="start" xml:space="preserve">datadir("exp_raw", "visualize_raw_neural", "{animal}_{day}_{kind}[_tag].{arrow|csv|nc}")</text></svg>
